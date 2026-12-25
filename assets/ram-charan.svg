@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 353 56" width="353" height="56" role="img" aria-labelledby="title">
+  <title id="title">Ram Charan</title>
+  <style>
+    .name { stroke: #202531 }
+    @media (prefers-color-scheme: dark) { .name { stroke: #f0f3fa } }
+  </style>
+  <g fill="none" stroke="#8971f5" stroke-width="7" transform="translate(24 28)">
+    <path d="M-23 0H23 M0 -23V23 M-16.26 -16.26L16.26 16.26 M-16.26 16.26L16.26 -16.26"/>
+  </g>
+  <g class="name" fill="none" stroke-width="5.5">
+    <path d="M65 46V10H78C94 10 94 30 78 30H65 M78 30L90 46"/>
+    <g id="a">
+      <ellipse cx="107" cy="33" rx="10.7" ry="11.5"/>
+      <path d="M118 20V46"/>
+    </g>
+    <path d="M128 46V20 M128 31C128 18 145 17 145 30V46 M145 31C145 18 162 17 162 30V46"/>
+    <path d="M211 19C202 2 179 9 179 28S202 54 211 37"/>
+    <path d="M219 46V8 M219 32C219 18 238 17 238 31V46"/>
+    <use href="#a" x="150"/>
+    <path d="M278 46V20 M278 33Q278 21 290 21"/>
+    <use href="#a" x="197"/>
+    <path d="M325 46V20 M325 32C325 18 344 17 344 31V46"/>
+  </g>
+</svg>
