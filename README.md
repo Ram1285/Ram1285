@@ -1,16 +1,44 @@
-## Hi there 👋
+# Ram Charan
 
-<!--
-**Ram1285/Ram1285** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI/ML Developer · Python · Generative AI**
 
-Here are some ideas to get you started:
+Building intelligent applications, exploring machine learning, and turning ideas into practical software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently focused on **LLMs, RAG systems, Deep Learning and Applied Machine Learning.**
+
+---
+
+### What I work with
+
+`Python` `C++` `SQL` `PyTorch` `TensorFlow`  
+`Scikit-learn` `Hugging Face` `FAISS` `FastAPI`  
+`React` `Git` `Docker`
+
+### Selected Work
+
+**[AI-Document-RAG](https://github.com/Ram1285/AI-Document-RAG)**
+
+Document-based question answering using Retrieval-Augmented Generation.
+
+**[Mini-Google](https://github.com/Ram1285/Mini-Google)**
+
+A search-engine project exploring information retrieval.
+
+### Currently Exploring
+
+- Building AI-powered applications
+- LLMs, RAG and semantic search
+- Machine Learning and Deep Learning
+- Data Structures and System Design
+
+---
+
+### Find me around the web
+
+[GitHub](https://github.com/Ram1285) · [LinkedIn](YOUR_LINKEDIN_URL)
+
+---
+
+<p align="center">
+  <sub>Less noise. More building.</sub>
+</p>
